@@ -6,7 +6,7 @@ const products = [
         category: "electronics",
         price: 79.99,
         originalPrice: 129.99,
-        description: "Premium noise-cancelling wireless headphones with 30-hour battery life",
+        description: "Premium noise-cancelling wireless headphones with 20-hour battery life",
         image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop",
         rating: 4.5,
         reviews: 248
